@@ -1,0 +1,163 @@
+{
+  "version": "9",
+  "items": {
+    "73beae0bcb97399dba1102028ce0845a": {
+      "src": "/Users/cshaik/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-stdlib-js/2.2.10/cc398f69bd21ae512926df9b8f3ed03691c5df63/kotlin-stdlib-js-2.2.10.klib"
+    },
+    "cda70c29b617323d7eeefc54c4e65ea6": {
+      "src": "/Users/cshaik/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-dom-api-compat/2.2.10/14f9aba1d99f0d17e81b6a7b82da446650456dea/kotlin-dom-api-compat-2.2.10.klib"
+    },
+    "e37e2ee1d9a0799e277058bc363a0482": {
+      "src": "/Users/cshaik/.gradle/caches/modules-2/files-2.1/org.jetbrains.compose.runtime/runtime-js/1.8.0/125ec0533bfb8e5487ae946b89fc30037d03ce6e/runtime-js-1.8.0.klib"
+    },
+    "a18e96ec33863c9834989712cc1047d3": {
+      "src": "/Users/cshaik/.gradle/caches/modules-2/files-2.1/org.jetbrains.compose.annotation-internal/annotation-js/1.8.0/c8100378edb776471ae8d143f28c7d2658f7e55a/annotation-js-1.8.0.klib"
+    },
+    "35b391b0be166771f2d159a773cca411": {
+      "src": "/Users/cshaik/.gradle/caches/modules-2/files-2.1/androidx.annotation/annotation-js/1.9.1/6d219a6975564a47194f0158198caef96aa0e9a4/annotation-js-1.9.1.klib"
+    },
+    "d93508c35ec089b7338ecb9416a297a4": {
+      "src": "/Users/cshaik/.gradle/caches/modules-2/files-2.1/org.jetbrains.compose.collection-internal/collection-js/1.8.0/9ab13675ab054b94a6ceb904404ebca3a9c11aa5/collection-js-1.8.0.klib"
+    },
+    "19211b9948b1b6361fcf50833b32409f": {
+      "src": "/Users/cshaik/.gradle/caches/modules-2/files-2.1/androidx.collection/collection-js/1.5.0/b43b0c0b846e7ae22232c30c6b93b1784c96da58/collection-js-1.5.0.klib"
+    },
+    "ec5f683e2e51ee8e5cdb632f5487b6e0": {
+      "src": "/Users/cshaik/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlinx/kotlinx-coroutines-core-js/1.8.1/6d0facd74a1b6ae17fa00d7034f31bde38ed4b2/kotlinx-coroutines-core-js-1.8.1.klib"
+    },
+    "ba8177ecda3981427862b37308d71b44": {
+      "src": "/Users/cshaik/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlinx/atomicfu-js/0.23.2/e19f377f0dc24137414f5f3e1be730f60aeb9539/atomicfu-js-0.23.2.klib"
+    },
+    "186999c4ed167765a2dfd8471f83f346": {
+      "src": "/Users/cshaik/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlinx-atomicfu-runtime/2.1.10/9e9fb6c3d248f83ba866099bdec09fc9049f54c9/kotlinx-atomicfu-runtime-2.1.10.klib"
+    },
+    "877e71efd42e191e86e3d5d71567cef5": {
+      "src": "/Users/cshaik/.gradle/caches/modules-2/files-2.1/org.jetbrains.compose.html/html-core-js/1.8.0/51ce2be0a5b7e0870160f33bff06802573ca20d5/html-core-js-1.8.0.klib",
+      "target": "html-core-js/1.8.0"
+    },
+    "3dd1926195de8fd31169280a8ddad8ad": {
+      "src": "/Users/cshaik/.gradle/caches/modules-2/files-2.1/org.jetbrains.compose.html/internal-html-core-runtime-js/1.8.0/68e6f8d73c2188ace8bc9ff23973dae9dc7ceab8/internal-html-core-runtime-js-1.8.0.klib"
+    },
+    "3673f0e7629fbd6a03507c27aff370f8": {
+      "src": "/Users/cshaik/.gradle/caches/modules-2/files-2.1/com.varabyte.kobweb/kobweb-core-js/0.23.2/facfbdfc3c43083088bd70f627df88524c71245f/kobweb-core-js-0.23.2.klib"
+    },
+    "4f05c438ba695c3feaab6c9cd2c32061": {
+      "src": "/Users/cshaik/.gradle/caches/modules-2/files-2.1/com.varabyte.kobweb/compose-html-ext-js/0.23.2/b5140507277323845e140d8c50943605d6ea1172/compose-html-ext-js-0.23.2.klib"
+    },
+    "431b7de9892ee2b907f9fc7e82c627a8": {
+      "src": "/Users/cshaik/.gradle/caches/modules-2/files-2.1/com.varabyte.kobweb/browser-ext-js/0.23.2/e4f786e79d07e03166cc619a0cad58750a7ee9f3/browser-ext-js-0.23.2.klib"
+    },
+    "03f54d9123cb72b97fd8939deb967d55": {
+      "src": "/Users/cshaik/.gradle/caches/modules-2/files-2.1/com.varabyte.kobweb/framework-annotations-js/0.23.2/fb2b0f62746575199445474aa1f5059fd4e84922/framework-annotations-js-0.23.2.klib"
+    },
+    "ce76ffd254ceffc46fe81b157f1d785f": {
+      "src": "/Users/cshaik/.gradle/caches/modules-2/files-2.1/com.varabyte.kobweb/kobweb-worker-interface-js/0.23.2/8b60236a37c0aeeb9bc24608009f0e43688c521c/kobweb-worker-interface-js-0.23.2.klib"
+    },
+    "be63d08341dd94f33cff26fb00152124": {
+      "src": "/Users/cshaik/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlinx/kotlinx-serialization-json-js/1.7.1/a6037b5a1642fc66fedbd260264a5e1d5258b320/kotlinx-serialization-json-js-1.7.1.klib"
+    },
+    "891831b6147a2c8907e6dd2c5ed12070": {
+      "src": "/Users/cshaik/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlinx/kotlinx-serialization-core-js/1.7.1/ae062cc98977062d0ca101b73905e615b5dd17a2/kotlinx-serialization-core-js-1.7.1.klib"
+    },
+    "38d1dbd3fc583b3daa8f498db44b73c3": {
+      "src": "/Users/cshaik/.gradle/caches/modules-2/files-2.1/com.varabyte.kobweb/kobweb-client-server-internal-js/0.23.2/fcce76ecc481ec81f312c50e0f351b75d10daa80/client-server-internal-js-0.23.2.klib"
+    },
+    "50b3ec3e39c6d625ee634cf3386c7173": {
+      "src": "/Users/cshaik/.gradle/caches/modules-2/files-2.1/com.varabyte.kobweb/kobweb-silk-js/0.23.2/816583c9e481ec4f8e61e7f2456f888308a6095a/kobweb-silk-js-0.23.2.klib"
+    },
+    "4d6386227f88b713968b665b95f336f9": {
+      "src": "/Users/cshaik/.gradle/caches/modules-2/files-2.1/com.varabyte.kobweb/silk-widgets-kobweb-js/0.23.2/f9030d5225f0ef1724dd65c60a349cbc2bb13a0f/silk-widgets-kobweb-js-0.23.2.klib"
+    },
+    "938984197d47f113529d375033d0e3c0": {
+      "src": "/Users/cshaik/.gradle/caches/modules-2/files-2.1/com.varabyte.kobweb/silk-widgets-js/0.23.2/82f4de813ca5148458e589d3353221fc97ac519f/silk-widgets-js-0.23.2.klib"
+    },
+    "043909292fa732d29d6990318d235508": {
+      "src": "/Users/cshaik/.gradle/caches/modules-2/files-2.1/com.varabyte.kobweb/silk-foundation-js/0.23.2/c5fa71e5828228ea5c191409557d2b9d962103ba/silk-foundation-js-0.23.2.klib"
+    },
+    "d32cd5ebf5ed42fe73b2469e18400c39": {
+      "src": "/Users/cshaik/.gradle/caches/modules-2/files-2.1/com.varabyte.kobweb/kobweb-compose-js/0.23.2/76179288f9b0d1ec819f5b0a47896991c9f82b3d/kobweb-compose-js-0.23.2.klib"
+    },
+    "1d5693988bd4f8455a1589e49b9758ce": {
+      "src": "/Users/cshaik/.gradle/caches/modules-2/files-2.1/com.varabyte.kobwebx/kobwebx-markdown-js/0.23.2/4d073ca1ea800f51d220c3ac3ba99e6eecdb35f6/kobwebx-markdown-js-0.23.2.klib"
+    },
+    "d59ebe5f5a1a104c382f473a5150f666": {
+      "src": "/Users/cshaik/.gradle/caches/modules-2/files-2.1/com.varabyte.kobwebx/kobwebx-frontmatter-js/0.23.2/14dca35a5a12798b99b626ea8bf7459512c45a04/kobwebx-frontmatter-js-0.23.2.klib"
+    },
+    "e1eb20ec48cce482c396d46c4da6adc0": {
+      "src": "/Users/cshaik/.gradle/caches/modules-2/files-2.1/io.ktor/ktor-client-core-js/2.3.4/88a20ddb44dd772ea09439ca9645529076000c16/ktor-client-core-js-2.3.4.klib",
+      "target": "ktor-ktor-client-core/2.3.4"
+    },
+    "5b93864d55523acaa5ca9bf48a054f00": {
+      "src": "/Users/cshaik/.gradle/caches/modules-2/files-2.1/io.ktor/ktor-events-js/2.3.4/5b9e2310c3909f6ff3bf11e0fedfbc9d848c98be/ktor-events-js-2.3.4.klib"
+    },
+    "4ec3bf303e35e508a1d4d5b1bbf946c4": {
+      "src": "/Users/cshaik/.gradle/caches/modules-2/files-2.1/io.ktor/ktor-http-js/2.3.4/85fc6ff7c322535e7aa1e64960fd7958de8bc7e1/ktor-http-js-2.3.4.klib"
+    },
+    "5b8bf049c84b7f2171105ff66d5e235c": {
+      "src": "/Users/cshaik/.gradle/caches/modules-2/files-2.1/io.ktor/ktor-utils-js/2.3.4/a631e137d6d69267735acd4ed89b5975ff6ab58c/ktor-utils-js-2.3.4.klib"
+    },
+    "8b6736b8c4f69e3da6c24e39bde5ee64": {
+      "src": "/Users/cshaik/.gradle/caches/modules-2/files-2.1/io.ktor/ktor-io-js/2.3.4/4d4ea6c499854244f46e46874fa1ecd09641461c/ktor-io-js-2.3.4.klib"
+    },
+    "728d61bee1c5924ba407883098deb110": {
+      "src": "/Users/cshaik/.gradle/caches/modules-2/files-2.1/io.ktor/ktor-websocket-serialization-js/2.3.4/a939f39194563ae51c765a3f4ceebbf0205eb2e4/ktor-websocket-serialization-js-2.3.4.klib"
+    },
+    "1ba09c9ba9877c0e1b76c9d0cfb31b87": {
+      "src": "/Users/cshaik/.gradle/caches/modules-2/files-2.1/io.ktor/ktor-serialization-js/2.3.4/aa4f83907cf52eff77173a1da2c8c43f320b172a/ktor-serialization-js-2.3.4.klib"
+    },
+    "03090d5d2fb431991e91add9fe35c48a": {
+      "src": "/Users/cshaik/.gradle/caches/modules-2/files-2.1/io.ktor/ktor-websockets-js/2.3.4/fff61253326e39e2514770176903b5a95c269884/ktor-websockets-js-2.3.4.klib"
+    },
+    "e4bd21b25d42a7f1539f002077955388": {
+      "src": "/Users/cshaik/.gradle/caches/modules-2/files-2.1/io.ktor/ktor-client-js-js/2.3.4/91d462a8141c6ec0aacfd9a94f44087eceba3551/ktor-client-js-js-2.3.4.klib"
+    },
+    "05d351ef64559fc7ca85466a3f94e8cb": {
+      "src": "/Users/cshaik/.gradle/caches/modules-2/files-2.1/io.ktor/ktor-client-content-negotiation-js/2.3.4/9560460cdfaa73b65f49cf364978c360221978a5/ktor-client-content-negotiation-js-2.3.4.klib"
+    },
+    "a3dd6a12a37544efe6df108c91740a22": {
+      "src": "/Users/cshaik/.gradle/caches/modules-2/files-2.1/io.ktor/ktor-serialization-kotlinx-json-js/2.3.4/a067b78ba6c794159149393e8f43eb1355866c74/ktor-serialization-kotlinx-json-js-2.3.4.klib"
+    },
+    "ab780a05cc824a498de345b734f0710f": {
+      "src": "/Users/cshaik/.gradle/caches/modules-2/files-2.1/io.ktor/ktor-serialization-kotlinx-js/2.3.4/7b14f3c6e71020de6c45c2730c61afb61a7cbb65/ktor-serialization-kotlinx-js-2.3.4.klib"
+    },
+    "0220d863504c0591fd8b9691e7acb8ac": {
+      "src": "/Users/cshaik/.gradle/caches/modules-2/files-2.1/io.insert-koin/koin-core-js/3.5.0/63a7228c21e96a10dddc1fb53840ad9f02769037/koin-core-js-3.5.0.klib"
+    },
+    "577db2933454f92ffca01cc51cf4f87e": {
+      "src": "/Users/cshaik/.gradle/caches/modules-2/files-2.1/co.touchlab/stately-concurrency-js/1.2.2/e4eaa8f6467f5bed7e655bb4b2709807b40a2c66/stately-concurrency-jsir-1.2.2.klib"
+    },
+    "5487d29b67c40c173e7b0482d14a9f9e": {
+      "src": "/Users/cshaik/.gradle/caches/modules-2/files-2.1/co.touchlab/stately-common-js/1.2.2/65dcba3ad904efdbd4bbdd608dbbcb3664ffe373/stately-common-jsir-1.2.2.klib"
+    },
+    "b0d5efc8255a381cb307174127d04d22": {
+      "src": "/Users/cshaik/.gradle/caches/modules-2/files-2.1/io.insert-koin/koin-compose-js/1.1.0/2d641e106e1e690c245f1c9ef4c89f021b997120/koin-compose-js-1.1.0.klib"
+    },
+    "88d0f9921fdbac15df3fd63921d73289": {
+      "src": "/Users/cshaik/.gradle/caches/modules-2/files-2.1/io.insert-koin/koin-compose-js/1.1.5/8214954611e87ae815665e56fff0c404c53153b0/koin-compose-js-1.1.5.klib"
+    },
+    "08ca5109ba22f75766dd3ae3428c8482": {
+      "src": "/Users/cshaik/.gradle/caches/modules-2/files-2.1/io.insert-koin/koin-core-js/3.5.6/326afa58113dc5833272c2990ec9c69b0f281bab/koin-core-js-3.5.6.klib"
+    },
+    "8f5192b9cd5dd4ebff567a096ac55d5e": {
+      "src": "/Users/cshaik/.gradle/caches/modules-2/files-2.1/co.touchlab/stately-concurrent-collections-js/2.0.6/c48c10202d419519b8f406ebe25e96936be8ab6c/stately-concurrent-collections-js-2.0.6.klib"
+    },
+    "07187a481f264e43b02402105cf082c4": {
+      "src": "/Users/cshaik/.gradle/caches/modules-2/files-2.1/co.touchlab/stately-concurrency-js/2.0.6/746dd5c7304813430dca41b603f0b53f92cb329/stately-concurrency-js-2.0.6.klib"
+    },
+    "e8dff326fbc24deed97392953d6d8f3d": {
+      "src": "/Users/cshaik/.gradle/caches/modules-2/files-2.1/co.touchlab/stately-strict-js/2.0.6/87751aeb596b71608024b00894c63071d7731c06/stately-strict-js-2.0.6.klib"
+    },
+    "2011f478fac651e2d641f4af8ea66ba9": {
+      "src": "/Users/cshaik/.gradle/caches/modules-2/files-2.1/io.insert-koin/koin-core-js/4.1.0/114071db30e752c0789f3ec3d4d44b2437ff1b2e/koin-core-js-4.1.0.klib"
+    },
+    "45469b17aa6a1aa4a19a5eeb7b511355": {
+      "src": "/Users/cshaik/.gradle/caches/modules-2/files-2.1/co.touchlab/stately-concurrent-collections-js/2.1.0/4a44cbc94acdd69901b076bcbfbff7407728e124/stately-concurrent-collections-js-2.1.0.klib"
+    },
+    "27bc0844f718b6bfb59e21565ee402f7": {
+      "src": "/Users/cshaik/.gradle/caches/modules-2/files-2.1/co.touchlab/stately-concurrency-js/2.1.0/6f77806e3d0eb9db39b7e74702da4ee2426a5a68/stately-concurrency-js-2.1.0.klib"
+    },
+    "08cd8541011afb4812ca1a22543fb66e": {
+      "src": "/Users/cshaik/.gradle/caches/modules-2/files-2.1/co.touchlab/stately-strict-js/2.1.0/e7087b8cb7f68d0109997753cfbb8c64c9f10a9b/stately-strict-js-2.1.0.klib"
+    }
+  }
+}

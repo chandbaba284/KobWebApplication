@@ -1,0 +1,12 @@
+# Kobweb ignores
+.kobweb/*
+!.kobweb/conf.yaml
+*.hprof
+.gradle/
+build/
+out/
+bin/
+.idea/
+*.ipr
+*.iws
+*.iml

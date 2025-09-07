@@ -1,0 +1,17 @@
+{
+  "name": "app",
+  "version": "unspecified",
+  "private": true,
+  "workspaces": [
+    "packages/app",
+    "packages/app-test",
+    "packages_imported/html-core-js/1.8.0",
+    "packages_imported/ktor-ktor-client-core/2.3.4"
+  ],
+  "devDependencies": {},
+  "dependencies": {},
+  "peerDependencies": {},
+  "optionalDependencies": {},
+  "bundledDependencies": [],
+  "resolutions": {}
+}
